@@ -1,0 +1,4 @@
+@media (max-width: 600px) {
+  header { font-size: 14px; padding: 10px; }
+  main { padding: 10px; }
+}
